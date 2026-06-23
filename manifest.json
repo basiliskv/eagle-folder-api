@@ -1,0 +1,16 @@
+{
+    "id": "5e77e5fd-6aa0-4f46-a00f-ec72ee47cc67",
+    "version": "1.0.0",
+    "platform": "all",
+    "arch": "all",
+    "name": "eagle-folder-api",
+    "logo": "/logo.png",
+    "keywords": [],
+    "devTools": false,
+    "main": {
+        "serviceMode": true,
+        "url": "index.html",
+        "width": 640,
+        "height": 480
+    }
+}

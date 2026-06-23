@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <style>
+        :root {
+            color-scheme: light dark;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        body {
+            margin: 0;
+            padding: 18px;
+            background: #2f3034;
+            color: #f2f2f2;
+            font-size: 13px;
+        }
+        h1 {
+            margin: 0 0 14px;
+            font-size: 17px;
+        }
+        label {
+            display: block;
+            margin-bottom: 6px;
+            color: #c7c8cc;
+        }
+        .row {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+        input {
+            flex: 1;
+            min-width: 0;
+            padding: 8px 10px;
+            border: 1px solid #55575e;
+            border-radius: 6px;
+            background: #242529;
+            color: #fff;
+        }
+        button {
+            padding: 8px 12px;
+            border: 1px solid #5a5c63;
+            border-radius: 6px;
+            background: #3e4047;
+            color: #fff;
+        }
+        #status {
+            padding: 9px 10px;
+            border-radius: 6px;
+            background: #204d30;
+            color: #d7ffdf;
+            margin-bottom: 12px;
+        }
+        #status.error {
+            background: #5b2b2b;
+            color: #ffdada;
+        }
+        #log {
+            height: 260px;
+            overflow: auto;
+            padding: 10px;
+            border-radius: 6px;
+            background: #242529;
+            color: #cfd0d4;
+            line-height: 1.55;
+        }
+    </style>
+    <script type="text/javascript" src="js/plugin.js"></script>
+</head>
+<body>
+    <h1>Ebook Server Folder Bridge</h1>
+    <label for="serverBase">Server</label>
+    <div class="row">
+        <input id="serverBase" type="text" placeholder="http://localhost:8000">
+        <button id="saveServerBase" type="button">保存</button>
+    </div>
+    <div id="status">starting</div>
+    <div id="log"></div>
+</body>
+</html>
